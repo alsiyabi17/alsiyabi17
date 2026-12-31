@@ -16,9 +16,6 @@ Software Engineering graduate with hands-on experience in full-stack web develop
 - 🤝 Looking to collaborate on open-source and web development projects
 - 🗣️ Arabic, English
 
-## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Malsiyabi7) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alsiyabi1711@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=firefox&logoColor=FF7139)](https://portfolio-xtab.onrender.com/)
-
 ## 💼 Experience
 
 **Software Engineer Trainee, Tamayuz Program** · OPAL · *Oct 2026 – Present*
