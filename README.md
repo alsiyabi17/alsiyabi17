@@ -74,7 +74,7 @@ Software Engineering graduate with hands-on experience in full-stack web develop
 
 - Performed quality checks and security compliance work on internal systems within the Project Management Office (PMO)
 
-### Team Leader, SparkToCode Program (Internship) · Rihal
+### SparkToCode Program (Internship) · Rihal
 <sub>Jun 2026 – Aug 2026</sub>
 
 - Team Leader for the final project, coordinating 5 developers through GitHub and Slack
