@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" role="img" aria-label="Mohammed Alsiyabi, Software Engineer, Muscat, Oman">
+  <style>
+    .s{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:14.5px;fill:#c9dbd5}
+    .k{fill:#7fd1b9}.v{fill:#f2c46d}.d{fill:#7f9a92}
+    .c{animation:b 1.2s steps(1) infinite}
+    @keyframes b{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.c{animation:none}}
+  </style>
+  <rect width="880" height="290" rx="14" fill="#10241f"/>
+  <text x="44" y="112" class="s" font-size="46" font-weight="700" fill="#f3f7f4">Mohammed</text>
+  <text x="44" y="164" class="s" font-size="46" font-weight="700" fill="#f3f7f4">Alsiyabi</text>
+  <text x="46" y="205" class="s" font-size="20" fill="#f2c46d">Software Engineer, full stack</text>
+  <text x="46" y="233" class="s" font-size="16" fill="#a9c1b9">React · Node.js · ASP.NET Core · Java</text>
+  <rect x="440" y="36" width="404" height="218" rx="10" fill="#0a1814" stroke="#28483f"/>
+  <text x="462" y="67" class="m"><tspan class="v">GET</tspan> /api/engineers/mohammed</text>
+  <text x="822" y="67" class="m" text-anchor="end"><tspan class="k">200 OK</tspan></text>
+  <path d="M440 84H844" stroke="#28483f"/>
+  <g class="m" xml:space="preserve">
+    <text x="462" y="112" class="d">{</text>
+    <text x="480" y="136"><tspan class="k">"location"</tspan>: <tspan class="v">"Muscat, Oman"</tspan>,</text>
+    <text x="480" y="160"><tspan class="k">"focus"</tspan>: <tspan class="v">"Full-Stack Web"</tspan>,</text>
+    <text x="480" y="184"><tspan class="k">"teamLed"</tspan>: <tspan class="v">5</tspan>,</text>
+    <text x="480" y="208"><tspan class="k">"training"</tspan>: <tspan class="v">"Tamayuz Program, OPAL"</tspan></text>
+    <text x="462" y="232" class="d">}</text>
+  </g>
+  <rect x="476" y="219" width="8" height="16" fill="#f2c46d" class="c"/>
+</svg>

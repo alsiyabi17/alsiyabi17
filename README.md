@@ -1,6 +1,11 @@
-# Hi, I'm Mohammed Alsiyabi 👋
+<p><img src="assets/header.svg" width="100%" alt="Mohammed Alsiyabi, Software Engineer in Muscat, Oman. Full-stack development with React, Node.js, ASP.NET Core and Java." /></p>
 
-**Software Engineer | Full-Stack Developer** · 📍 Muscat, Oman
+<p align="center">
+  <a href="https://linkedin.com/in/Malsiyabi7"><img src="https://img.shields.io/badge/LinkedIn-1f6f5c?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:alsiyabi1711@gmail.com"><img src="https://img.shields.io/badge/Email_me-1f6f5c?style=for-the-badge" alt="Email me" /></a>
+  <a href="https://portfolio-xtab.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-1f6f5c?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://github.com/alsiyabi17?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1f6f5c?style=for-the-badge" alt="Repositories" /></a>
+</p>
 
 ## 💫 About Me
 Software Engineering graduate with hands-on experience in full-stack web development using React.js, Node.js, TypeScript, ASP.NET Core, MongoDB and SQL.
