@@ -7,73 +7,111 @@
   <a href="https://github.com/alsiyabi17?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1f6f5c?style=for-the-badge" alt="Repositories" /></a>
 </p>
 
-## 💫 About Me
+## 👋 About me
+
 Software Engineering graduate with hands-on experience in full-stack web development using React.js, Node.js, TypeScript, ASP.NET Core, MongoDB and SQL.
 
-- 🌱 Currently building back-end skills with **Java** in the Tamayuz Program at OPAL, delivered by Codeline
-- 👥 Led a team of 5 developers during the SparkToCode internship
+- 🌱 Currently building back-end skills with **Java** in the **Tamayuz Program** at OPAL, delivered by Codeline
+- 👥 Led a team of **5 developers** during the SparkToCode internship
 - 🤖 Built **Khibra AI**, an AI-powered internship matching platform
 - 🤝 Looking to collaborate on open-source and web development projects
-- 🗣️ Arabic, English
+
+## 🚀 Projects
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🤖 Khibra AI</h3>
+      <p>Connects university students in Oman with companies. AI parses student CVs and a custom scoring algorithm ranks job matches. Includes JWT authentication and an admin dashboard.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔧 Vehicle Service Center</h3>
+      <p>Full-stack service center system built during the SparkToCode program.</p>
+      <p><code>ASP.NET Core</code> <code>C#</code> <code>React</code> <code>SQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ <a href="https://github.com/alsiyabi17/SmartFinder">SmartFinder</a></h3>
+      <p>Restaurant finder with search, favorites, reservations and an admin dashboard.</p>
+      <p><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code></p>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Tech stack
+
+<table>
+  <tr>
+    <td><b>Front end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,js,ts,html,css,bootstrap,redux" height="40" alt="React, JavaScript, TypeScript, HTML5, CSS3, Bootstrap, Redux" /><br><code>React Router</code> <code>React Hook Form</code></td>
+  </tr>
+  <tr>
+    <td><b>Back end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,cs,dotnet,nodejs,express,python" height="40" alt="Java, C#, .NET, Node.js, Express.js, Python" /><br><code>ASP.NET Core</code> <code>EF Core</code> <code>JWT</code></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql" height="40" alt="MongoDB, MySQL" /><br><code>SQL Server</code></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma" height="40" alt="Git, GitHub, Docker, Postman, Figma" /><br><code>Render</code> <code>Nodemon</code> <code>Cisco</code></td>
+  </tr>
+</table>
 
 ## 💼 Experience
 
-**Software Engineer Trainee, Tamayuz Program** · OPAL · *Oct 2026 – Present*
+### Software Engineer Trainee, Tamayuz Program · OPAL
+<sub>Oct 2026 – Present</sub>
+
 - Back-end software engineering training using Java
 - Collaborating with the team through Slack, GitHub and ClickUp
 
-**Security Compliance Intern** · Vodafone Oman · *Sep 2026 – Oct 2026*
+### Security Compliance Intern · Vodafone Oman
+<sub>Sep 2026 – Oct 2026</sub>
+
 - Performed quality checks and security compliance work on internal systems within the Project Management Office (PMO)
 
-**SparkToCode Program (Internship)** · Rihal · *Jun 2026 – Aug 2026*
+### Team Leader, SparkToCode Program (Internship) · Rihal
+<sub>Jun 2026 – Aug 2026</sub>
+
 - Team Leader for the final project, coordinating 5 developers through GitHub and Slack
 - Developed a full-stack Vehicle Service Center system using ASP.NET Core, C#, React and SQL
 - Implemented JWT authentication and protected API endpoints
 
-**Software Developer Intern** · Global Computer Services L.L.C · *Jun 2024 – Jul 2024*
-- Built practical skills with Express.js and CSS
+<details>
+<summary><b>Earlier internships</b></summary>
+<br>
 
-**Hardware Technician Intern** · Ministry of Health Oman · *Jul 2023 – Aug 2023*
-- Gained hands-on hardware skills and took part in the central printing project
+| Role | Where | When | What I did |
+|:--|:--|:--|:--|
+| **Software Developer Intern** | Global Computer Services L.L.C | Jun 2024 – Jul 2024 | Built practical skills with Express.js and CSS |
+| **Hardware Technician Intern** | Ministry of Health Oman | Jul 2023 – Aug 2023 | Gained hands-on hardware skills and took part in the central printing project |
 
-## 🚀 Projects
-
-| Project | Description | Tech |
-| --- | --- | --- |
-| **Khibra AI** | Connects university students in Oman with companies. AI parses student CVs and a custom scoring algorithm ranks job matches. Includes JWT authentication and an admin dashboard. | React, TypeScript, Node.js, Express, MongoDB |
-| **Vehicle Service Center** | Full-stack service center system built during the SparkToCode program. | ASP.NET Core, C#, React, SQL |
-| **[SmartFinder](https://github.com/alsiyabi17/SmartFinder)** | Restaurant finder with search, favorites, reservations and an admin dashboard. | MongoDB, Express, React, Node.js |
+</details>
 
 ## 🎓 Education
-**Bachelor's Degree, Software Engineering** · University of Technology and Applied Sciences · *2021 – 2026*
 
-## 💻 Tech Stack
+**Bachelor's Degree, Software Engineering**<br>
+University of Technology and Applied Sciences<br>
+<sub>2021 – 2026</sub>
 
-**Front-End**
+## 📊 GitHub stats
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)
-
-**Back-End**
-
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-**Databases**
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-
-## 📊 GitHub Stats
-![](https://github-readme-stats.shion.dev/api?username=Alsiyabi17&theme=cobalt&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Alsiyabi17&theme=cobalt&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Alsiyabi17&theme=cobalt&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Alsiyabi17&amp;include_all_commits=true&amp;count_private=true&amp;show_icons=true&amp;bg_color=10241f&amp;title_color=f2c46d&amp;text_color=c9dbd5&amp;icon_color=7fd1b9&amp;border_color=28483f" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Alsiyabi17&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact&amp;bg_color=10241f&amp;title_color=f2c46d&amp;text_color=c9dbd5&amp;icon_color=7fd1b9&amp;border_color=28483f" height="170" alt="Most used languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Alsiyabi17&amp;background=10241f&amp;border=28483f&amp;stroke=28483f&amp;ring=7fd1b9&amp;fire=f2c46d&amp;currStreakNum=f3f7f4&amp;currStreakLabel=f2c46d&amp;sideNums=f3f7f4&amp;sideLabels=c9dbd5&amp;dates=7f9a92" alt="GitHub contribution streak" />
+</p>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=merko" alt="Random developer quote" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Alsiyabi17&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">🌍 Arabic · English</p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Alsiyabi17&amp;color=1f6f5c" alt="Profile views" /></p>
